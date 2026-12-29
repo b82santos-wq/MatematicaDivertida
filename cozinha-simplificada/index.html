@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Cozinha Simplificada — ImbictaLabs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #F9F6F0;
+      color: #222;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    h1 { color: #2E7D32; margin-top: 0; }
+    h2 { color: #D84315; }
+    a { color: #1d4ed8; }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .lang-switch button {
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .lang-switch button.active {
+      background: #2E7D32;
+      color: #fff;
+      border-color: #2E7D32;
+    }
+    [data-lang] { display: none; }
+    .badge {
+      display: inline-block;
+      background: #FBBF24;
+      color: #333;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 13px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang-switch">
+    <button data-set-lang="pt">🇵🇹 Português</button>
+    <button data-set-lang="en">🇬🇧 English</button>
+    <button data-set-lang="es">🇪🇸 Español</button>
+    <button data-set-lang="fr">🇫🇷 Français</button>
+    <button data-set-lang="de">🇩🇪 Deutsch</button>
+  </div>
+
+  <div class="card">
+    <section data-lang="pt">
+      <div class="badge">Em breve na Google Play (Android)</div>
+      <h1>A Cozinha Simplificada</h1>
+      <p>Planeia os teus almoços, jantares e sobremesas de forma fácil, saudável e económica.</p>
+      <h2>O que podes fazer na app</h2>
+      <ul>
+        <li>Escolher entre Almoço, Jantar ou Sobremesa;</li>
+        <li>Filtrar por preferências: carne vermelha, carne branca, peixe ou vegan;</li>
+        <li>Receitas caseiras com ingredientes para 2 pessoas, tempo e modo de preparo passo a passo;</li>
+        <li>Marcar receitas já experimentadas e reiniciar o ciclo com “Novo Mês”;</li>
+        <li>Interface disponível em Português, Inglês, Espanhol, Francês e Alemão.</li>
+      </ul>
+      <p>A app será gratuita e suportada por publicidade. Haverá uma compra única da Versão PRO para remover todos os anúncios.</p>
+      <p><a href="privacidade.html">Política de Privacidade</a></p>
+    </section>
+
+    <section data-lang="en">
+      <div class="badge">Coming soon on Google Play (Android)</div>
+      <h1>A Cozinha Simplificada</h1>
+      <p>Plan your lunches, dinners and desserts easily, healthily and affordably.</p>
+      <h2>What you can do</h2>
+      <ul>
+        <li>Choose Lunch, Dinner or Dessert;</li>
+        <li>Filter by preference: red meat, white meat, fish or vegan;</li>
+        <li>Home-style recipes for 2 people with ingredients, time and step-by-step instructions;</li>
+        <li>Mark recipes you already tried and reset with “New Month”;</li>
+        <li>Available in Portuguese, English, Spanish, French and German.</li>
+      </ul>
+      <p>The app will be free and supported by ads. A one-time PRO Version purchase will remove all ads.</p>
+      <p><a href="privacidade.html">Privacy Policy</a></p>
+    </section>
+
+    <section data-lang="es">
+      <div class="badge">Próximamente en Google Play (Android)</div>
+      <h1>A Cozinha Simplificada</h1>
+      <p>Planifica tus almuerzos, cenas y postres de forma fácil, saludable y económica.</p>
+      <h2>Qué puedes hacer</h2>
+      <ul>
+        <li>Elegir Almuerzo, Cena o Postre;</li>
+        <li>Filtrar por preferencia: carne roja, carne blanca, pescado o vegano;</li>
+        <li>Recetas caseras para 2 personas con ingredientes, tiempo y modo de preparación paso a paso;</li>
+        <li>Marcar recetas ya probadas y reiniciar con “Nuevo Mes”;</li>
+        <li>Disponible en portugués, inglés, español, francés y alemán.</li>
+      </ul>
+      <p>La app será gratuita y estará financiada por publicidad. La compra única de la Versión PRO eliminará todos los anuncios.</p>
+      <p><a href="privacidade.html">Política de Privacidad</a></p>
+    </section>
+
+    <section data-lang="fr">
+      <div class="badge">Bientôt sur Google Play (Android)</div>
+      <h1>A Cozinha Simplificada</h1>
+      <p>Planifiez vos déjeuners, dîners et desserts de manière simple, saine et économique.</p>
+      <h2>Ce que vous pouvez faire</h2>
+      <ul>
+        <li>Choisir Déjeuner, Dîner ou Dessert ;</li>
+        <li>Filtrer par préférence : viande rouge, viande blanche, poisson ou végan ;</li>
+        <li>Des recettes maison pour 2 personnes avec ingrédients, temps et préparation étape par étape ;</li>
+        <li>Marquer les recettes déjà testées et recommencer avec « Nouveau Mois » ;</li>
+        <li>Disponible en portugais, anglais, espagnol, français et allemand.</li>
+      </ul>
+      <p>L'application sera gratuite et financée par la publicité. Un achat unique de la Version PRO supprimera toutes les publicités.</p>
+      <p><a href="privacidade.html">Politique de Confidentialité</a></p>
+    </section>
+
+    <section data-lang="de">
+      <div class="badge">Bald auf Google Play (Android)</div>
+      <h1>A Cozinha Simplificada</h1>
+      <p>Plane deine Mittagessen, Abendessen und Desserts einfach, gesund und günstig.</p>
+      <h2>Was du tun kannst</h2>
+      <ul>
+        <li>Mittagessen, Abendessen oder Dessert wählen;</li>
+        <li>Nach Präferenz filtern: rotes Fleisch, weißes Fleisch, Fisch oder vegan;</li>
+        <li>Hausrezepte für 2 Personen mit Zutaten, Zeit und Schritt-für-Schritt-Anleitung;</li>
+        <li>Bereits probierte Rezepte markieren und mit „Neuer Monat“ zurücksetzen;</li>
+        <li>Verfügbar auf Portugiesisch, Englisch, Spanisch, Französisch und Deutsch.</li>
+      </ul>
+      <p>Die App wird kostenlos sein und durch Werbung finanziert. Ein einmaliger Kauf der PRO-Version entfernt alle Werbeanzeigen.</p>
+      <p><a href="privacidade.html">Datenschutzerklärung</a></p>
+    </section>
+
+    <footer>© ImbictaLabs — www.imbictalabs.com</footer>
+  </div>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('[data-lang]');
+  const buttons = document.querySelectorAll('[data-set-lang]');
+  function setLang(lang) {
+    sections.forEach(s => s.style.display = s.getAttribute('data-lang') === lang ? 'block' : 'none');
+    buttons.forEach(b => b.classList.toggle('active', b.getAttribute('data-set-lang') === lang));
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(b => b.addEventListener('click', () => setLang(b.getAttribute('data-set-lang'))));
+  const browserLang = (navigator.language || 'pt').slice(0,2).toLowerCase();
+  setLang(['pt','en','es','fr','de'].includes(browserLang) ? browserLang : 'en');
+</script>
+</body>
+</html>
