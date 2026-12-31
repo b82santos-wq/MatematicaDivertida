@@ -42,11 +42,20 @@
       content: "";
       position: fixed;
       inset: 0;
-      background: url("/logo.png") center / min(92vw, 88vh) no-repeat;
+      background: url("/logo.png") left 3vw center / min(26vw, 52vh) no-repeat;
       filter: grayscale(100%) contrast(0.85);
       opacity: 0.42;
       pointer-events: none;
       z-index: 0;
+    }
+
+    /* Em ecrãs mais estreitos (tablets/telemóveis), centra no topo e mais suave */
+    @media (max-width: 900px) {
+      body::before {
+        background-position: center top 16px;
+        background-size: 260px;
+        opacity: 0.14;
+      }
     }
 
     /* Véu suave por cima para não atrapalhar o texto */
@@ -242,7 +251,6 @@
           🌐 Jogar no Browser
         </a>
 
-        <!-- Substitui SUBSTITUI_PELO_PACKAGE_ID pelo ID real da app na Play Store -->
         <a class="btn btn-green" href="https://play.google.com/store/apps/details?id=com.matematicadivertida.app" target="_blank" rel="noopener">
           ▶ Descarregar na Google Play
         </a>
