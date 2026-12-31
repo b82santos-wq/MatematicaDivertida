@@ -37,14 +37,15 @@
       overflow-x: hidden;
     }
 
-    /* Logo da Imbicta Labs como fundo da página em tons de cinza */
+   /* Logo da Imbicta Labs como marca de água à esquerda em tons de cinza */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       background: url("/logo.png") left 3vw center / min(26vw, 52vh) no-repeat;
-      filter: grayscale(100%) contrast(0.85);
-      opacity: 0.42;
+      filter: grayscale(100%) brightness(1.12) contrast(1.15);
+      mix-blend-mode: multiply;
+      opacity: 0.35;
       pointer-events: none;
       z-index: 0;
     }
